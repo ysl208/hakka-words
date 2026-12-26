@@ -9,15 +9,10 @@
 "sixian": "ngi³¹gung²⁴",
 "moedict_id": "09269"
 },
-"muk-mi-mau": {
+"muk-mi-mao": {
 "chars": "目眉毛",
 "sixian": "mug²mi¹¹mo²⁴",
 "moedict_id": "08903"
-},
-"teu-na-mau": {
-"chars": "頭那毛",
-"sixian": "teu¹¹na¹¹mo²⁴",
-"moedict_id": "12684"
 },
 "zoi-sun": {
 "chars": "嘴脣",
@@ -99,7 +94,7 @@
 "sixian": "fad²fo³¹",
 "moedict_id": "02723"
 },
-"tiau-wu": {
+"tiao-wu": {
 "chars": "跳舞",
 "sixian": "tiau⁵⁵vu³¹",
 "moedict_id": "12826"
@@ -254,7 +249,7 @@
 "sixian": "fu⁵⁵",
 "moedict_id": "03183"
 },
-"vu-set": {
+"wu-set": {
 "chars": "烏色",
 "sixian": "vu²⁴sed²",
 "moedict_id": "13647"
@@ -489,7 +484,7 @@
 "sixian": "xiag²",
 "moedict_id": "13858"
 },
-"min-dau-loi": {
+"min-dao-loi": {
 "chars": "眠",
 "sixian": "min¹¹",
 "moedict_id": "08604"
