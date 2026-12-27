@@ -1,83 +1,188 @@
 {
-"zoi-gok": {
-"chars": "嘴角",
-"sixian": "zoi⁵⁵gog²",
-"moedict_id": "14788"
+"ap-e": {
+"chars": "鴨仔",
+"sixian": "ab²e³¹",
+"moedict_id": "00046"
 },
-"ngi-gung": {
-"chars": "耳公",
-"sixian": "ngi³¹gung²⁴",
-"moedict_id": "09269"
+"ba-si": {
+"chars": "巴士",
+"sixian": "ba⁵⁵sii³¹",
+"moedict_id": "00137"
 },
-"muk-mi-mao": {
-"chars": "目眉毛",
-"sixian": "mug²mi¹¹mo²⁴",
-"moedict_id": "08903"
+"bak-zoi": {
+"chars": "擘嘴",
+"sixian": "bag²zoi⁵⁵",
+"moedict_id": "00215"
 },
-"teu-na-mao": {
-"chars": "頭那毛",
-"sixian": "teu¹¹na¹¹mo²⁴",
-"moedict_id": "12684"
+"ban-ma": {
+"chars": "斑馬",
+"sixian": "ban²⁴ma²⁴",
+"moedict_id": "00251"
 },
-"zoi-sun": {
-"chars": "嘴脣",
-"sixian": "zoi⁵⁵sun¹¹",
-"moedict_id": "14792"
+"bat": {
+"chars": "八",
+"sixian": "bad²",
+"moedict_id": "00166"
 },
-"zoi": {
-"chars": "嘴",
-"sixian": "zoi⁵⁵",
-"moedict_id": "14787"
+"bi-e": {
+"chars": "杯仔",
+"sixian": "bi²⁴e³¹",
+"moedict_id": "00401"
 },
-"pi-gung": {
-"chars": "鼻公",
-"sixian": "pi⁵⁵gung²⁴",
-"moedict_id": "10194"
+"biao": {
+"chars": "飆",
+"sixian": "beu²⁴",
+"moedict_id": "00379"
 },
-"sa-ma": {
-"chars": "舌嫲",
-"sixian": "sad⁵ma¹¹",
-"moedict_id": "10993"
+"chiang-set": {
+"chars": "青色",
+"sixian": "qiang²⁴sed²",
+"moedict_id": "10594"
 },
-"su-bi": {
-"chars": "手髀",
-"sixian": "su³¹bi³¹",
-"moedict_id": "12125"
+"chit": {
+"chars": "七",
+"sixian": "qid²",
+"moedict_id": "10631"
 },
-"su": {
-"chars": "手",
-"sixian": "su³¹",
-"moedict_id": "12123"
-},
-"shiung-pu": {
-"chars": "胸脯",
-"sixian": "hiung²⁴pu¹¹",
-"moedict_id": "05438"
-},
-"su-zi": {
-"chars": "手指",
-"sixian": "su³¹zii³¹",
-"moedict_id": "12145"
-},
-"teu-na": {
-"chars": "頭那",
-"sixian": "teu¹¹na¹¹",
-"moedict_id": "12662"
-},
-"chit-teu": {
+"chit-teo": {
 "chars": "膝頭",
 "sixian": "qid²teu¹¹",
 "moedict_id": "10649"
 },
-"kiok": {
-"chars": "腳",
-"sixian": "giog²",
-"moedict_id": "04171"
+"dang-gao": {
+"chars": "頂高",
+"sixian": "dang³¹go²⁴",
+"moedict_id": "02051"
+},
+"den-e": {
+"chars": "凳仔",
+"sixian": "den⁵⁵e³¹",
+"moedict_id": "02131"
+},
+"den-e-step-stool": {
+"chars": "凳仔",
+"sixian": "den⁵⁵e³¹",
+"moedict_id": "02131"
+},
+"diao-e": {
+"chars": "鳥仔",
+"sixian": "diau²⁴e³¹",
+"moedict_id": "02221"
+},
+"du-muk-soi": {
+"chars": "啄目睡",
+"sixian": "dug²mug²soi⁵⁵",
+"moedict_id": "02529"
+},
+"du-si": {
+"chars": "肚屎",
+"sixian": "du³¹sii³¹",
+"moedict_id": "02485"
+},
+"fa": {
+"chars": "花",
+"sixian": "fa²⁴",
+"moedict_id": "02644"
+},
+"fa-yan": {
+"chars": "花園",
+"sixian": "fa²⁴ien¹¹",
+"moedict_id": "02658"
+},
+"fan": {
+"chars": "飯",
+"sixian": "fan⁵⁵",
+"moedict_id": "02833"
+},
+"fat-fo": {
+"chars": "發火",
+"sixian": "fad²fo³¹",
+"moedict_id": "02723"
+},
+"foi-set": {
+"chars": "灰色",
+"sixian": "foi²⁴sed²",
+"moedict_id": "03009"
+},
+"fon-shi": {
+"chars": "歡喜",
+"sixian": "fon²⁴hi³¹",
+"moedict_id": "03012"
+},
+"fu": {
+"chars": "褲",
+"sixian": "fu⁵⁵",
+"moedict_id": "03183"
+},
+"fung-set": {
+"chars": "紅色",
+"sixian": "fung¹¹sed²",
+"moedict_id": "03355"
+},
+"ga-biak": {
+"chars": "隔壁",
+"sixian": "gag²biag²",
+"moedict_id": "03483"
+},
+"gam-e": {
+"chars": "柑仔",
+"sixian": "gam²⁴e³¹",
+"moedict_id": "03502"
+},
+"giu": {
+"chars": "九",
+"sixian": "giu³¹",
+"moedict_id": "04217"
+},
+"goi-pi": {
+"chars": "蓋被",
+"sixian": "goi⁵⁵pi²⁴",
+"moedict_id": "04448"
+},
+"ha-boi": {
+"chars": "下背",
+"sixian": "ha²⁴boi⁵⁵",
+"moedict_id": "04821"
+},
+"ha-ma": {
+"chars": "蛤蟆",
+"sixian": "ha¹¹ma¹¹",
+"moedict_id": "04840"
+},
+"hai": {
+"chars": "鞋",
+"sixian": "hai¹¹",
+"moedict_id": "04921"
+},
+"heo-go": {
+"chars": "猴哥",
+"sixian": "heu¹¹go²⁴",
+"moedict_id": "05111"
+},
+"hoi-mien": {
+"chars": "海綿",
+"sixian": "hoi³¹mien¹¹",
+"moedict_id": "05571"
 },
 "kiang-kin": {
 "chars": "頸根",
 "sixian": "giang³¹gin²⁴",
 "moedict_id": "03823"
+},
+"kiang-wi-e": {
+"chars": "頸圍仔",
+"sixian": "giang³¹vi¹¹e³¹",
+"moedict_id": "03827"
+},
+"kieo-e": {
+"chars": "狗仔",
+"sixian": "gieu³¹e³¹",
+"moedict_id": "04029"
+},
+"kiok": {
+"chars": "腳",
+"sixian": "giog²",
+"moedict_id": "04171"
 },
 "kiok-bi": {
 "chars": "腳髀",
@@ -89,474 +194,354 @@
 "sixian": "giog²zii³¹",
 "moedict_id": "04187"
 },
-"du-si": {
-"chars": "肚屎",
-"sixian": "du³¹sii³¹",
-"moedict_id": "02485"
-},
-"fat-fo": {
-"chars": "發火",
-"sixian": "fad²fo³¹",
-"moedict_id": "02723"
-},
-"tiao-wu": {
-"chars": "跳舞",
-"sixian": "tiau⁵⁵vu³¹",
-"moedict_id": "12826"
-},
-"fon-shi": {
-"chars": "歡喜",
-"sixian": "fon²⁴hi³¹",
-"moedict_id": "03012"
-},
-"biao": {
-"chars": "飆",
-"sixian": "beu²⁴",
-"moedict_id": "00379"
-},
-"siao": {
-"chars": "笑",
-"sixian": "seu⁵⁵",
-"moedict_id": "11463"
-},
-"du-muk-soi": {
-"chars": "啄目睡",
-"sixian": "dug²mug²soi⁵⁵",
-"moedict_id": "02529"
-},
-"bak-zoi": {
-"chars": "擘嘴",
-"sixian": "bag²zoi⁵⁵",
-"moedict_id": "00215"
-},
-"tsiuk-kiu": {
-"chars": "足球",
-"sixian": "jiug²kiu¹¹",
-"moedict_id": "06630"
-},
-"shan-e": {
-"chars": "弦仔",
-"sixian": "hien¹¹e³¹",
-"moedict_id": "05311"
-},
-"ga-biak": {
-"chars": "隔壁",
-"sixian": "gag²biag²",
-"moedict_id": "03483"
-},
-"dang-gao": {
-"chars": "頂高",
-"sixian": "dang³¹go²⁴",
-"moedict_id": "02051"
-},
-"ha-boi": {
-"chars": "下背",
-"sixian": "ha²⁴boi⁵⁵",
-"moedict_id": "04821"
+"kiun": {
+"chars": "裙",
+"sixian": "kiun¹¹",
+"moedict_id": "07045"
 },
 "kiung-ziao": {
 "chars": "弓蕉",
 "sixian": "giung²⁴zeu²⁴",
 "moedict_id": "04266"
 },
-"li-zi": {
-"chars": "荔枝",
-"sixian": "li³¹zii²⁴",
-"moedict_id": "07483"
-},
-"gam-e": {
-"chars": "柑仔",
-"sixian": "gam²⁴e³¹",
-"moedict_id": "03502"
-},
-"tao-e": {
-"chars": "桃仔",
-"sixian": "to¹¹e³¹",
-"moedict_id": "13028"
-},
-"li-e": {
-"chars": "梨仔",
-"sixian": "li¹¹e³¹",
-"moedict_id": "07475"
-},
-"tsao-moi": {
-"chars": "草莓",
-"sixian": "co³¹moi¹¹",
-"moedict_id": "01316"
-},
-"lon": {
-"chars": "卵",
-"sixian": "lon³¹",
-"moedict_id": "08009"
-},
-"fan": {
-"chars": "飯",
-"sixian": "fan⁵⁵",
-"moedict_id": "02833"
-},
-"tong": {
-"chars": "湯",
-"sixian": "tong²⁴",
-"moedict_id": "13143"
-},
-"den-e": {
-"chars": "凳仔",
-"sixian": "den⁵⁵e³¹",
-"moedict_id": "02131"
-},
 "kuai-e": {
 "chars": "筷仔",
 "sixian": "kuai⁵⁵e³¹",
 "moedict_id": "07231"
-},
-"bi-e": {
-"chars": "杯仔",
-"sixian": "bi²⁴e³¹",
-"moedict_id": "00401"
-},
-"pan-e": {
-"chars": "盤仔",
-"sixian": "pan¹¹e³¹",
-"moedict_id": "10018"
-},
-"zok-sam-fu": {
-"chars": "著衫褲",
-"sixian": "zog²sam²⁴fu⁵⁵",
-"moedict_id": "14782"
-},
-"mao-e": {
-"chars": "帽仔",
-"sixian": "mo⁵⁵e³¹",
-"moedict_id": "08785"
-},
-"kiang-wi-e": {
-"chars": "頸圍仔",
-"sixian": "giang³¹vi¹¹e³¹",
-"moedict_id": "03827"
-},
-"hai": {
-"chars": "鞋",
-"sixian": "hai¹¹",
-"moedict_id": "04921"
-},
-"kiun": {
-"chars": "裙",
-"sixian": "kiun¹¹",
-"moedict_id": "07045"
-},
-"sam": {
-"chars": "衫",
-"sixian": "sam²⁴",
-"moedict_id": "11092"
-},
-"fu": {
-"chars": "褲",
-"sixian": "fu⁵⁵",
-"moedict_id": "03183"
-},
-"wu-set": {
-"chars": "烏色",
-"sixian": "vu²⁴sed²",
-"moedict_id": "13647"
-},
-"yun": {
-"chars": "雲",
-"sixian": "iun¹¹",
-"moedict_id": "06343"
-},
-"chiang-set": {
-"chars": "青色",
-"sixian": "qiang²⁴sed²",
-"moedict_id": "10594"
-},
-"foi-set": {
-"chars": "灰色",
-"sixian": "foi²⁴sed²",
-"moedict_id": "03009"
-},
-"tien-kiung": {
-"chars": "天弓",
-"sixian": "tien²⁴giung²⁴",
-"moedict_id": "12862"
-},
-"lok-yi": {
-"chars": "落雨",
-"sixian": "log⁵i³¹",
-"moedict_id": "07958"
-},
-"fung-set": {
-"chars": "紅色",
-"sixian": "fung¹¹sed²",
-"moedict_id": "03355"
-},
-"lok-siet": {
-"chars": "落雪",
-"sixian": "log⁵xied²",
-"moedict_id": "07978"
-},
-"nyit-teu": {
-"chars": "日頭",
-"sixian": "ngid²teu¹¹",
-"moedict_id": "09409"
-},
-"za-e": {
-"chars": "遮仔",
-"sixian": "za²⁴e³¹",
-"moedict_id": "14169"
-},
-"vong-set": {
-"chars": "黃色",
-"sixian": "vong¹¹sed²",
-"moedict_id": "13611"
-},
-"sam-three": {
-"chars": "衫",
-"sixian": "sam²⁴",
-"moedict_id": "11092"
-},
-"fi-ki": {
-"chars": "飛行機",
-"sixian": "fi²⁴hang¹¹gi²⁴",
-"moedict_id": "02879"
-},
-"to-tsa": {
-"chars": "拖車",
-"sixian": "to²⁴ca²⁴",
-"moedict_id": "13012"
-},
-"ba-si": {
-"chars": "巴士",
-"sixian": "ba⁵⁵sii³¹",
-"moedict_id": "00137"
-},
-"tien-tsa": {
-"chars": "電車",
-"sixian": "tien⁵⁵ca²⁴",
-"moedict_id": "12957"
-},
-"fa-yan": {
-"chars": "花園",
-"sixian": "fa²⁴ien¹¹",
-"moedict_id": "02658"
-},
-"ne-gung": {
-"chars": "蟻公",
-"sixian": "ngie⁵⁵gung²⁴",
-"moedict_id": "09428"
-},
-"ap-e": {
-"chars": "鴨仔",
-"sixian": "ab²e³¹",
-"moedict_id": "00046"
-},
-"ng-e": {
-"chars": "魚仔",
-"sixian": "ng¹¹e³¹",
-"moedict_id": "09124"
-},
-"ha-ma": {
-"chars": "蛤蟆",
-"sixian": "ha¹¹ma¹¹",
-"moedict_id": "04840"
 },
 "lao-tsu": {
 "chars": "老鼠",
 "sixian": "lo⁵⁵cu³¹",
 "moedict_id": "07936"
 },
-"sa-go": {
-"chars": "蛇哥",
-"sixian": "sa¹¹go²⁴",
-"moedict_id": "10943"
+"li-e": {
+"chars": "梨仔",
+"sixian": "li¹¹e³¹",
+"moedict_id": "07475"
 },
-"diao-e": {
-"chars": "鳥仔",
-"sixian": "diau²⁴e³¹",
-"moedict_id": "02221"
-},
-"kieu-e": {
-"chars": "狗仔",
-"sixian": "gieu³¹e³¹",
-"moedict_id": "04029"
-},
-"zu-e": {
-"chars": "豬仔",
-"sixian": "zu²⁴e³¹",
-"moedict_id": "14926"
-},
-"tu-e": {
-"chars": "兔仔",
-"sixian": "tu⁵⁵e³¹",
-"moedict_id": "13202"
-},
-"mien-yong": {
-"chars": "綿羊",
-"sixian": "mien¹¹iong¹¹",
-"moedict_id": "08550"
-},
-"tung-vut-yan": {
-"chars": "動物園",
-"sixian": "tung⁵⁵vud⁵ien¹¹",
-"moedict_id": "13347"
-},
-"siong": {
-"chars": "象",
-"sixian": "xiong⁵⁵",
-"moedict_id": "14125"
-},
-"si-e": {
-"chars": "梳仔",
-"sixian": "sii²⁴e³¹",
-"moedict_id": "11508"
-},
-"heu-go": {
-"chars": "猴哥",
-"sixian": "heu¹¹go²⁴",
-"moedict_id": "05111"
-},
-"ban-ma": {
-"chars": "斑馬",
-"sixian": "ban²⁴ma²⁴",
-"moedict_id": "00251"
-},
-"mien-pa": {
-"chars": "面帕",
-"sixian": "mien⁵⁵pa⁵⁵",
-"moedict_id": "08561"
-},
-"hoi-mien": {
-"chars": "海綿",
-"sixian": "hoi³¹mien¹¹",
-"moedict_id": "05571"
-},
-"ti-zan": {
-"chars": "地毯",
-"sixian": "ti⁵⁵tan³¹",
-"moedict_id": "12765"
-},
-"si-e-comb": {
-"chars": "梳仔",
-"sixian": "sii²⁴e³¹",
-"moedict_id": "11508"
-},
-"den-e-step-stool": {
-"chars": "凳仔",
-"sixian": "den⁵⁵e³¹",
-"moedict_id": "02131"
-},
-"nga-gao": {
-"chars": "牙膏",
-"sixian": "nga¹¹gau²⁴",
-"moedict_id": "09172"
-},
-"min-tsong": {
-"chars": "眠床",
-"sixian": "min¹¹cong¹¹",
-"moedict_id": "08605"
-},
-"pi": {
-"chars": "被",
-"sixian": "pi²⁴",
-"moedict_id": "10128"
-},
-"su-book": {
-"chars": "書",
-"sixian": "su²⁴",
-"moedict_id": "12094"
-},
-"nyat-gong": {
-"chars": "月光",
-"sixian": "ngied⁵gong²⁴",
-"moedict_id": "09435"
-},
-"tsim-teu": {
-"chars": "枕頭",
-"sixian": "ziim³¹teu¹¹",
-"moedict_id": "14576"
-},
-"sen-e": {
-"chars": "星仔",
-"sixian": "sen²⁴e³¹",
-"moedict_id": "11363"
-},
-"nam": {
-"chars": "揇",
-"sixian": "nam³¹",
-"moedict_id": "09062"
-},
-"siak": {
-"chars": "惜",
-"sixian": "xiag²",
-"moedict_id": "13858"
-},
-"min-dao-loi": {
-"chars": "眠",
-"sixian": "min¹¹",
-"moedict_id": "08604"
-},
-"goi-pi": {
-"chars": "蓋被",
-"sixian": "goi⁵⁵pi²⁴",
-"moedict_id": "04448"
-},
-"m": {
-"chars": "五",
-"sixian": "ng³¹",
-"moedict_id": "09140"
-},
-"fa": {
-"chars": "花",
-"sixian": "fa²⁴",
-"moedict_id": "02644"
-},
-"si": {
-"chars": "四",
-"sixian": "xi⁵⁵",
-"moedict_id": "13813"
-},
-"yit": {
-"chars": "一",
-"sixian": "id²",
-"moedict_id": "05821"
-},
-"shi-kiu": {
-"chars": "氣球",
-"sixian": "hi⁵⁵kiu¹¹",
-"moedict_id": "05218"
-},
-"lo-pet": {
-"chars": "蘿蔔",
-"sixian": "lo¹¹ped⁵",
-"moedict_id": "07866"
-},
-"bat": {
-"chars": "八",
-"sixian": "bad²",
-"moedict_id": "00166"
-},
-"giu": {
-"chars": "九",
-"sixian": "giu³¹",
-"moedict_id": "04217"
-},
-"chit": {
-"chars": "七",
-"sixian": "qid²",
-"moedict_id": "10631"
+"li-zi": {
+"chars": "荔枝",
+"sixian": "li³¹zii²⁴",
+"moedict_id": "07483"
 },
 "liuk": {
 "chars": "六",
 "sixian": "liug²",
 "moedict_id": "07813"
 },
-"sak-teu": {
+"lok-siet": {
+"chars": "落雪",
+"sixian": "log⁵xied²",
+"moedict_id": "07978"
+},
+"lok-yi": {
+"chars": "落雨",
+"sixian": "log⁵i³¹",
+"moedict_id": "07958"
+},
+"lon": {
+"chars": "卵",
+"sixian": "lon³¹",
+"moedict_id": "08009"
+},
+"m": {
+"chars": "五",
+"sixian": "ng³¹",
+"moedict_id": "09140"
+},
+"mao-e": {
+"chars": "帽仔",
+"sixian": "mo⁵⁵e³¹",
+"moedict_id": "08785"
+},
+"mien-pa": {
+"chars": "面帕",
+"sixian": "mien⁵⁵pa⁵⁵",
+"moedict_id": "08561"
+},
+"mien-yong": {
+"chars": "綿羊",
+"sixian": "mien¹¹iong¹¹",
+"moedict_id": "08550"
+},
+"min-tsong": {
+"chars": "眠床",
+"sixian": "min¹¹cong¹¹",
+"moedict_id": "08605"
+},
+"muk-mi-mao": {
+"chars": "目眉毛",
+"sixian": "mug²mi¹¹mo²⁴",
+"moedict_id": "08903"
+},
+"nam": {
+"chars": "揇",
+"sixian": "nam³¹",
+"moedict_id": "09062"
+},
+"ne-gung": {
+"chars": "蟻公",
+"sixian": "ngie⁵⁵gung²⁴",
+"moedict_id": "09428"
+},
+"ng-e": {
+"chars": "魚仔",
+"sixian": "ng¹¹e³¹",
+"moedict_id": "09124"
+},
+"nga-gao": {
+"chars": "牙膏",
+"sixian": "nga¹¹gau²⁴",
+"moedict_id": "09172"
+},
+"ngi-gung": {
+"chars": "耳公",
+"sixian": "ngi³¹gung²⁴",
+"moedict_id": "09269"
+},
+"nyat-gong": {
+"chars": "月光",
+"sixian": "ngied⁵gong²⁴",
+"moedict_id": "09435"
+},
+"nyit-teo": {
+"chars": "日頭",
+"sixian": "ngid²teu¹¹",
+"moedict_id": "09409"
+},
+"pan-e": {
+"chars": "盤仔",
+"sixian": "pan¹¹e³¹",
+"moedict_id": "10018"
+},
+"pi": {
+"chars": "被",
+"sixian": "pi²⁴",
+"moedict_id": "10128"
+},
+"pi-gung": {
+"chars": "鼻公",
+"sixian": "pi⁵⁵gung²⁴",
+"moedict_id": "10194"
+},
+"sa-go": {
+"chars": "蛇哥",
+"sixian": "sa¹¹go²⁴",
+"moedict_id": "10943"
+},
+"sa-ma": {
+"chars": "舌嫲",
+"sixian": "sad⁵ma¹¹",
+"moedict_id": "10993"
+},
+"sak-teo": {
 "chars": "石頭",
 "sixian": "sag⁵teu¹¹",
 "moedict_id": "11018"
+},
+"sam": {
+"chars": "衫",
+"sixian": "sam²⁴",
+"moedict_id": "11092"
+},
+"sam-three": {
+"chars": "三",
+"sixian": "sam²⁴",
+"moedict_id": "11041"
+},
+"sen-e": {
+"chars": "星仔",
+"sixian": "sen²⁴e³¹",
+"moedict_id": "11363"
+},
+"shan-e": {
+"chars": "弦仔",
+"sixian": "hien¹¹e³¹",
+"moedict_id": "05311"
+},
+"shi-kiu": {
+"chars": "氣球",
+"sixian": "hi⁵⁵kiu¹¹",
+"moedict_id": "05218"
+},
+"shiung-pu": {
+"chars": "胸脯",
+"sixian": "hiung²⁴pu¹¹",
+"moedict_id": "05438"
+},
+"si": {
+"chars": "四",
+"sixian": "xi⁵⁵",
+"moedict_id": "13813"
+},
+"si-e": {
+"chars": "梳仔",
+"sixian": "sii²⁴e³¹",
+"moedict_id": "11508"
+},
+"si-e-comb": {
+"chars": "梳仔",
+"sixian": "sii²⁴e³¹",
+"moedict_id": "11508"
+},
+"siak": {
+"chars": "惜",
+"sixian": "xiag²",
+"moedict_id": "13858"
+},
+"siao": {
+"chars": "笑",
+"sixian": "seu⁵⁵",
+"moedict_id": "11463"
+},
+"siong": {
+"chars": "象",
+"sixian": "xiong⁵⁵",
+"moedict_id": "14125"
+},
+"su": {
+"chars": "手",
+"sixian": "su³¹",
+"moedict_id": "12123"
+},
+"su-bi": {
+"chars": "手髀",
+"sixian": "su³¹bi³¹",
+"moedict_id": "12125"
+},
+"su-book": {
+"chars": "書",
+"sixian": "su²⁴",
+"moedict_id": "12094"
+},
+"su-zi": {
+"chars": "手指",
+"sixian": "su³¹zii³¹",
+"moedict_id": "12145"
 },
 "sup": {
 "chars": "十",
 "sixian": "siib⁵",
 "moedict_id": "11663"
+},
+"tao-e": {
+"chars": "桃仔",
+"sixian": "to¹¹e³¹",
+"moedict_id": "13028"
+},
+"teo-na": {
+"chars": "頭那",
+"sixian": "teu¹¹na¹¹",
+"moedict_id": "12662"
+},
+"teo-na-mao": {
+"chars": "頭那毛",
+"sixian": "teu¹¹na¹¹mo²⁴",
+"moedict_id": "12684"
+},
+"ti-zan": {
+"chars": "地毯",
+"sixian": "ti⁵⁵tan³¹",
+"moedict_id": "12765"
+},
+"tiao-wu": {
+"chars": "跳舞",
+"sixian": "tiau⁵⁵vu³¹",
+"moedict_id": "12826"
+},
+"tien-kiung": {
+"chars": "天弓",
+"sixian": "tien²⁴giung²⁴",
+"moedict_id": "12862"
+},
+"tien-tsa": {
+"chars": "電車",
+"sixian": "tien⁵⁵ca²⁴",
+"moedict_id": "12957"
+},
+"to-tsa": {
+"chars": "拖車",
+"sixian": "to²⁴ca²⁴",
+"moedict_id": "13012"
+},
+"tong": {
+"chars": "湯",
+"sixian": "tong²⁴",
+"moedict_id": "13143"
+},
+"tsao-moi": {
+"chars": "草莓",
+"sixian": "co³¹moi¹¹",
+"moedict_id": "01316"
+},
+"tsim-teo": {
+"chars": "枕頭",
+"sixian": "ziim³¹teu¹¹",
+"moedict_id": "14576"
+},
+"tsiuk-kiu": {
+"chars": "足球",
+"sixian": "jiug²kiu¹¹",
+"moedict_id": "06630"
+},
+"tu-e": {
+"chars": "兔仔",
+"sixian": "tu⁵⁵e³¹",
+"moedict_id": "13202"
+},
+"tung-vut-yan": {
+"chars": "動物園",
+"sixian": "tung⁵⁵vud⁵ien¹¹",
+"moedict_id": "13347"
+},
+"vong-set": {
+"chars": "黃色",
+"sixian": "vong¹¹sed²",
+"moedict_id": "13611"
+},
+"wu-set": {
+"chars": "烏色",
+"sixian": "vu²⁴sed²",
+"moedict_id": "13647"
+},
+"yit": {
+"chars": "一",
+"sixian": "id²",
+"moedict_id": "05821"
+},
+"yun": {
+"chars": "雲",
+"sixian": "iun¹¹",
+"moedict_id": "06343"
+},
+"za-e": {
+"chars": "遮仔",
+"sixian": "za²⁴e³¹",
+"moedict_id": "14169"
+},
+"zoi": {
+"chars": "嘴",
+"sixian": "zoi⁵⁵",
+"moedict_id": "14787"
+},
+"zoi-gok": {
+"chars": "嘴角",
+"sixian": "zoi⁵⁵gog²",
+"moedict_id": "14788"
+},
+"zoi-sun": {
+"chars": "嘴脣",
+"sixian": "zoi⁵⁵sun¹¹",
+"moedict_id": "14792"
+},
+"zok-sam-fu": {
+"chars": "著衫褲",
+"sixian": "zog²sam²⁴fu⁵⁵",
+"moedict_id": "14782"
+},
+"zu-e": {
+"chars": "豬仔",
+"sixian": "zu²⁴e³¹",
+"moedict_id": "14926"
 }
 }
