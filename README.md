@@ -1,6 +1,6 @@
-# Ngái hòk Hakka fà! · Hear the words
+# Ngai hok Hakka fa! · Hear the words
 
-The pronunciation page for the picture book **Ngái hòk Hakka fà! (My first 200 Hakka words)**.
+The pronunciation page for the picture book **Ngai hok Hakka fa! (My first 200 Hakka words)**.
 Scan the QR code on the book's sound guide, or open:
 
 **https://ysl208.github.io/hakka-words/**
@@ -16,7 +16,7 @@ To jump straight to one page, add its number to the address, e.g. `https://ysl20
    - One word or phrase per file. Leave about half a second of quiet before and after.
    - A quiet room, phone about 20 cm from your mouth.
 2. **Name the file** using the *file name* column in [`recording-list.csv`](recording-list.csv),
-   for example `pi-gung.mp3` for pì-gūng (nose). Phone recordings saved as **.m4a** work too (`pi-gung.m4a`).
+   for example `pi-gung.mp3` for pi-gung (nose). Phone recordings saved as **.m4a** work too (`pi-gung.m4a`).
 3. **Upload it** on GitHub: open the [`audio`](audio) folder → **Add file** → **Upload files** →
    drag the files in → **Commit changes**. A file with the same name replaces the old one.
 4. Wait a minute or two, then reload the page. The button turns colourful and plays.
