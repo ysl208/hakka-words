@@ -31,6 +31,26 @@ When you upload the family's version:
 2. Open [`standins.json`](standins.json) → ✏️ edit, delete that word's entry (its name plus the `{ … }` block, and the comma before or after it), then **Commit changes**.
    The "dictionary voice" note then disappears for that word.
 
+
+## Songs (book 2)
+
+The songs page is at **https://ysl208.github.io/hakka-words/songs/** (titles and players only; the lyrics are in the book).
+Upload each song recording into [`audio/songs`](audio/songs) the same way as the words, named:
+
+| Song | File name |
+|---|---|
+| Nyat gong-gong (Moon song) | `nyat-gong-gong.mp3` |
+| Dap ban-e (Pat the dough) | `dap-ban-e.mp3` |
+| Gong gong gong (Swing song) | `gong-gong-gong.mp3` |
+| Yong-gok-gi (Pigtails) | `yong-gok-gi.mp3` |
+| Yim-fo-tsung (Firefly) | `yim-fo-tsung.mp3` |
+| A, B, C (Curry song) | `a-b-c.mp3` |
+| Chet chika (Cut, scoop and chew) | `chet-chika.mp3` |
+| Baby chao (Baby chew) | `baby-chao.mp3` |
+| Ngai he yit ge hakka nyin (I am Hakka) | `ngai-he-yit-ge-hakka-nyin.mp3` |
+
+.m4a works too. A song without a file shows "recording coming soon".
+
 ---
 
 ## What's in this repository
