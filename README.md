@@ -47,7 +47,7 @@ Upload each song recording into [`audio/songs`](audio/songs) the same way as the
 | A, B, C (Curry song) | `a-b-c.mp3` |
 | Chet chika (Cut, scoop and chew) | `chet-chika.mp3` |
 | Baby chao (Baby chew) | `baby-chao.mp3` |
-| Ngai he yit ge hakka nyin (I am Hakka) | `ngai-he-yit-ge-hakka-nyin.mp3` |
+| Hakka nyin tsong Hakka go (Hakka people sing Hakka songs) | `hakka-nyin-tsong-hakka-go.mp3` |
 
 .m4a works too. A song without a file shows "recording coming soon".
 
